@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a100d" />
+    <meta
+      name="description"
+      content="The Day Greenfield Forgot - an interactive mystery game about lost memories."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⌚</text></svg>"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>The Day Greenfield Forgot</title>
+  </head>
+  <body>
+    <h1 class="visually-hidden">The Day Greenfield Forgot</h1>
+    <main class="game-wrap" data-game-version="1.7">
+      <section
+        id="game-stage"
+        class="game-stage"
+        aria-label="The Day Greenfield Forgot game"
+        data-testid="game-stage"
+      ></section>
+      <div class="global-controls" aria-label="Game controls">
+        <button
+          id="restart-game"
+          class="restart-button"
+          type="button"
+          data-testid="restart-game"
+        >
+          Restart the story
+        </button>
+        <button
+          id="sound-toggle"
+          class="sound-button"
+          type="button"
+          data-testid="sound-toggle"
+          aria-pressed="false"
+        >
+          Turn the sound on
+        </button>
+      </div>
+      <div class="global-right-controls">
+        <button
+          id="about-creator"
+          class="creator-button"
+          type="button"
+          data-testid="about-creator"
+        >
+          About the creator
+        </button>
+        <button
+          id="inventory-indicator"
+          class="inventory-indicator"
+          type="button"
+          aria-label="Clock gear collected"
+          aria-hidden="true"
+          data-testid="gear-indicator"
+          disabled
+          hidden
+        >
+          <img
+            src="assets/images/hospital/memory/special/silver-gear.webp"
+            alt=""
+            draggable="false"
+          />
+        </button>
+      </div>
+      <audio
+        id="background-music"
+        preload="none"
+        loop
+        data-source="assets/audio/greenfield-mystery-ambience.mp3"
+        data-available="true"
+        data-testid="background-music"
+        aria-hidden="true"
+      ></audio>
+    </main>
+
+    <script src="js/game.js" defer></script>
+  </body>
+</html>
